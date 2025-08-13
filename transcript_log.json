@@ -1,0 +1,12 @@
+{"chunk": "This is the first sentence.", "timestamp": "2025-02-26T19:02:23.395623", "context": []}
+{"chunk": "Here's another interesting piece of the transcript.", "timestamp": "2025-02-26T19:02:24.400783", "context": ["This is the first sentence."]}
+{"chunk": "This is the final test sentence to evaluate the transcript manager.", "timestamp": "2025-02-26T19:02:25.406000", "context": ["This is the first sentence.", "Here's another interesting piece of the transcript."]}
+{"chunk": "This is the first sentence.", "timestamp": "2025-02-27T03:23:26.761207", "context": []}
+{"chunk": "Here's another interesting piece of the transcript.", "timestamp": "2025-02-27T03:23:27.767002", "context": ["This is the first sentence."]}
+{"chunk": "This is the final test sentence to evaluate the transcript manager.", "timestamp": "2025-02-27T03:23:28.772219", "context": ["This is the first sentence.", "Here's another interesting piece of the transcript."]}
+{"chunk": "My name is Mathis and I drive a red car.", "timestamp": "2025-04-14T04:40:14.955768", "context": []}
+{"chunk": "I work in the junk removal industry in Olympia, WA.", "timestamp": "2025-04-14T04:40:15.460925", "context": ["My name is Mathis and I drive a red car."]}
+{"chunk": "My favorite pizza is pepperoni.", "timestamp": "2025-04-14T04:40:15.966170", "context": ["My name is Mathis and I drive a red car.", "I work in the junk removal industry in Olympia, WA."]}
+{"chunk": "I recently got a promotion at work.", "timestamp": "2025-04-14T04:40:16.471411", "context": ["My name is Mathis and I drive a red car.", "I work in the junk removal industry in Olympia, WA.", "My favorite pizza is pepperoni."]}
+{"chunk": "I enjoy outdoor activities during the weekends.", "timestamp": "2025-04-14T04:40:16.976631", "context": ["I work in the junk removal industry in Olympia, WA.", "My favorite pizza is pepperoni.", "I recently got a promotion at work."]}
+{"chunk": "I'm planning to upgrade my vehicle soon.", "timestamp": "2025-04-14T04:40:17.481922", "context": ["My favorite pizza is pepperoni.", "I recently got a promotion at work.", "I enjoy outdoor activities during the weekends."]}
